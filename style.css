@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ body {
+    font-family: Arial, sans-serif;
+ }
+ /* Navbar styles */
+ nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #808080;
+    padding: 15px 0;
+    transition: background-color 0.3s ease;
+ }
+ nav.scrolled{
+    background-color: #333;
+ }
+ /* Menu list */
+ nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    
+ }
+ nav ul li{
+    padding-right: 20px;
+ }
+ /* Menu links */
+ nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    transition: color 0.3s;
+ }
+ /* Hover effect */
+nav ul li a:hover {
+  color: #ff9800;
+}
+
+/* Change text color on scroll */
+nav.scrolled ul li a {
+  color: white;
+}
+
+/* Page content */
+.content {
+  margin-top: 100px;
+  padding: 40px;
+  height: 2000px;
+}
